@@ -1,5 +1,5 @@
 Welcome to the Rapid SCADA wiki!
 
-The information about the source code is here. 
+Here you can find only the information about the source code. 
 
 Use [Rapid SCADA Forum](http://forum.rapidscada.org/) as a knowledge base.
