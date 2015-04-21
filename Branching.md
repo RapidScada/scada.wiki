@@ -1,0 +1,1 @@
+[Branching model](https://guides.github.com/introduction/flow/)
