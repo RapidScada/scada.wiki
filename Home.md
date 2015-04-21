@@ -1,3 +1,3 @@
-Welcome to the scada wiki!
+Welcome to the Rapid SCADA wiki!
 
-[Branching model](https://guides.github.com/introduction/flow/)
+The information about the source code is here. Use [Rapid SCADA Forum](http://forum.rapidscada.org/) as a knowledge base.
